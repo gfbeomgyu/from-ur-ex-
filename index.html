@@ -2,45 +2,92 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<title>For u 💗</title>
+<title>For You 💗</title>
 
 <style>
-body {
-    margin:0;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg,#ffd1e8,#ff9ecf);
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    height:100vh;
+body{
+margin:0;
+font-family: 'Arial', sans-serif;
+background:linear-gradient(135deg,#ffd6e8,#ff9fcf);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
 }
 
-.card {
-    background:white;
-    padding:40px;
-    border-radius:20px;
-    text-align:center;
-    box-shadow:0 10px 30px rgba(0,0,0,0.2);
-    animation: fade 2s ease;
-    max-width:400px;
+.card{
+background:white;
+padding:45px;
+border-radius:25px;
+text-align:center;
+max-width:420px;
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+animation:fadeIn 2s ease;
+position:relative;
 }
 
-h1 {
-    color:#ff4d88;
+h1{
+color:#ff4d88;
+margin-bottom:15px;
 }
 
-p {
-    font-size:18px;
-    color:#555;
+p{
+color:#555;
+font-size:18px;
+line-height:1.6;
 }
 
-@keyframes fade {
-    from {opacity:0; transform:translateY(20px);}
-    to {opacity:1; transform:translateY(0);}
+.signature{
+margin-top:15px;
+font-style:italic;
+color:#888;
 }
 
-.music {
-    margin-top:20px;
+button{
+margin-top:25px;
+background:#ff4d88;
+color:white;
+border:none;
+padding:14px 28px;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,.25);
+animation:pulse 2s infinite;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.note{
+margin-top:10px;
+font-size:14px;
+color:#999;
+}
+
+.heart{
+position:absolute;
+color:#ff6fa5;
+font-size:20px;
+animation:fall 6s linear infinite;
+}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.07);}
+100%{transform:scale(1);}
+}
+
+@keyframes fall{
+0%{top:-10%; opacity:1;}
+100%{top:110%; opacity:0;}
 }
 </style>
 </head>
@@ -51,21 +98,34 @@ p {
 <h1>Happy Valentine 💗</h1>
 
 <p>
-Hiiiii!! Ik kyknya too much deh buat make a valentine card for an ex.. heheheh. tapiii tiap aku denger kata valentine i always immediately think of u. even hubungan kita was too short, less than a month wkwk. but the memories i’ll remember it all to well and the person too ofc. idk km pake pelet apasi😭🙏🏻 but it really sticks in my heart duhhh.. hmmmm that’s all, hope u’re very very happy in this life. i always look forward to seeing u again in the next life.
-Thank you for being part of my story.  
-I hope you’re always happy 🤍
+Hiiiii!! Ik kyknya too much deh buat make a valentine card for an ex.. heheheh. tapiii tiap aku denger kata valentine i always immediately think of u. 
+even hubungan kita was too short, less than a month wkwk. but the memories i’ll remember it all to well and the person too ofc. 
+idk km pake pelet apasi😭🙏🏻 but it really sticks in my heart duhhh.. 
+hmmmm that’s all, hope u’re very very happy in this life. 
+i always look forward to seeing u again in the next life💓 
+Thank you for being part of my life once.  
+I truly hope you’re happy — always.
 </p>
 
-<p>— 🌷</p>
+<div class="signature">—🌷</div>
 
-    <div class="music">
-        <iframe width="250" height="140"
-        src="https://youtu.be/sRxrwjOtIag?si=63By2Q5Xw0MGbq8V"
-        frameborder="0"
-        allow="autoplay; encrypted-media"
-        allowfullscreen></iframe>
-    </div>
+<button onclick="window.open('https://www.youtube.com/watch?v=tollGa3S0o8','_blank')">
+Play Our Song 🎶
+</button>
+
+<div class="note">the song that still reminds me of you</div>
 </div>
+
+<script>
+for(let i=0;i<18;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💗";
+heart.style.left=Math.random()*100+"%";
+heart.style.animationDuration=4+Math.random()*4+"s";
+document.body.appendChild(heart);
+}
+</script>
 
 </body>
 </html>
